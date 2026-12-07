@@ -76,7 +76,7 @@ flowchart TB
 - Stream bridge: hands backbone events to stream processing in the same unified format.
 - Portability: names describe function, so the same map holds whichever implementation sits behind a service.
 
-## 4. Integration Architecture
+## 3. Integration Architecture
 
 ```mermaid
 flowchart LR
@@ -111,7 +111,7 @@ flowchart LR
 - Site systems: single sign-on, certificates, network zones and notification channels are yours and stay under your control.
 - Boundary: every connection stays inside your network boundary.
 
-## 6. License Information
+## 4. License Information
 
 <!-- BEGIN COMMON LICENSE SECTION -->
 
