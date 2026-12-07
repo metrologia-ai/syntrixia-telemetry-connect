@@ -4,7 +4,7 @@
 
 **Copyright (c) 2024-2027 Metrologia, LLC. All Rights Reserved.**
 
-**Last Updated:** 2026-11-27
+**Last Updated:** 2026-11-30
 **Created:** 2026-11-27
 
 General proprietary license for sale, published beside this file: `METROLOGIA-LICENSE.md`. How to apply for this license: `LICENSE-REQUEST.md` and https://www.metrologia.io/apply_license.html.
@@ -42,7 +42,7 @@ General proprietary license for sale, published beside this file: `METROLOGIA-LI
 - **Agreement**: this Metrologia Syntrixia Free License-to-Use, its Schedules and any Written Consent issued under it.
 - **Metrologia**: Metrologia, LLC, 809 Whitetail Dr, Round Rock, TX 78681, USA, and its successors and assigns.
 - **Licensee**: the legal entity that accepts this Agreement and qualifies as an Eligible Licensee.
-- **Syntrixia Suite**: all software, source code, object code, container images, charts, scripts, configuration, dashboards, schemas, prompts, agent definitions, documentation, designs, test assets and updates authored by or for Metrologia and delivered to Licensee under the name Syntrixia® or `syntrixia-*`, including the Syntrixia® products DataFabrica™ AI, DataFabricaLakehouse™, ModellusFabrica™ AI, TelemetryConnect™ AI and EqpLife Ontology™.
+- **Syntrixia Suite**: all software, source code, object code, container images, charts, scripts, configuration, dashboards, schemas, prompts, agent definitions, documentation, designs, test assets and updates authored by or for Metrologia and delivered to Licensee under the name Syntrixia® or `syntrixia-*`, including the Syntrixia® products DataFabrica™ AI, DataFabricaLakehouse™, ModellusFabrica™ AI, TelemetryConnect™ AI, EqpLife Ontology™ and Syntrixia ObserveSpace™.
 - **Metrologia Materials**: the portions of the Syntrixia Suite authored by Metrologia, excluding Third-Party Components.
 - **Modification**: any change, enhancement, improvement, fix, translation, adaptation or derivative work of Metrologia Materials, in any form, including configuration, scripts, prompts, dashboards and agent definitions that embed or build on Metrologia Materials.
 - **Customized Version**: the Syntrixia Suite as modified by or for Licensee, including every Modification.
